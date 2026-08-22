@@ -1,0 +1,22 @@
+:root {
+  --lms-primary: #4f46e5;
+  --lms-secondary: #64748b;
+}
+
+body {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background-color: #f8f9fa;
+}
+
+.navbar-brand {
+  font-weight: 700;
+}
+
+.card {
+  border: none;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.progress {
+  height: 8px;
+}
