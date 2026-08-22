@@ -41,7 +41,7 @@ A full-featured Learning Management System built with **MongoDB, Express.js, Rea
 ## Tech Stack
 
 **Frontend:** React.js, React Router DOM, Bootstrap 5, React Bootstrap, Axios, React Hook Form, React Icons
-**Backend:** Node.js, Express.js, JWT, Bcrypt.js, Multer (+ Cloudinary storage adapter)
+**Backend:** Node.js, Express.js, JWT, Bcrypt.js, Multer
 **Database:** MongoDB with Mongoose ODM
 
 ## Project Structure
@@ -49,7 +49,7 @@ A full-featured Learning Management System built with **MongoDB, Express.js, Rea
 ```
 lms-project/
 ├── server/                  # Express API
-│   ├── config/               # DB & Cloudinary config
+│   ├── config/               # DB 
 │   ├── models/                # Mongoose schemas
 │   ├── middleware/            # Auth, RBAC, upload, error handling
 │   ├── controllers/           # Route logic
@@ -261,6 +261,3 @@ Key production notes:
 - No course reviews/ratings or certificate generation yet.
 - Quiz timer does not persist across a page refresh mid-attempt (a refresh restarts the timer).
 
-## License
-
-This project is provided as-is for educational purposes. Add your preferred license here (MIT recommended for open-source use).
